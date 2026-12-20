@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en" class="no-js is-locked">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#2a1a0a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{couple}}">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{title}}">
+  <meta name="twitter:description" content="{{description}}">
+  <!--if live--><meta property="og:url" content="{{siteUrl}}/">
+  <meta property="og:image" content="{{siteUrl}}/img/preview.jpg">
+  <meta name="twitter:image" content="{{siteUrl}}/img/preview.jpg"><!--end-->
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="/designs/img/mahal-doors.webp?v=2" fetchpriority="high" media="not all and (min-aspect-ratio: 11/10)">
+  <link rel="preload" as="image" href="/designs/img/mahal-doors-wide.webp?v=1" fetchpriority="high" media="(min-aspect-ratio: 11/10)">
+  <style>body{--doors:url('/designs/img/mahal-doors.webp?v=2');--ar:0.5581;--scene-x:68%;--L:26.95%;--R:74.22%;--T:32.19%;--B:77.51%;--S:50.585%;--H:45.32%;--WL:23.635%;--WR:23.635%;--bgw-l:423.101%;--bgw-r:423.101%;--bgh:220.653%;--bgx-l:35.291%;--bgx-r:66.241%;--bgy:58.87%;--ky:38.4%;--kd:17.92%;--kxl:48.63%;--kxr:52.48%}@media (min-aspect-ratio: 11/10){body{--doors:url('/designs/img/mahal-doors-wide.webp?v=1');--ar:1.7917;--scene-x:50%;--L:42.3%;--R:57.99%;--T:32.6%;--B:78.91%;--S:50.145%;--H:46.31%;--WL:7.845%;--WR:7.845%;--bgw-l:1274.697%;--bgw-r:1274.697%;--bgh:215.936%;--bgx-l:45.901%;--bgx-r:54.414%;--bgy:60.719%;--ky:37.26%;--kd:17.64%;--kxl:48.36%;--kxr:52.58%}}</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amita:wght@400;700&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap">
+  <link rel="stylesheet" href="/designs/real.css?v=20">
+  <link rel="stylesheet" href="/designs/skins.css?v=16">
+  <script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
+  <noscript><style>.tap,.topbar,.form,.waypoint{display:none!important}</style></noscript>
+</head>
+<body class="theme-mahal skin skin-floral has-knockers compact" data-theme="mahal" data-design="1a">
+
+  <div class="loader" id="loader" aria-hidden="true"><div class="loader__ring"></div><p class="loader__text">{{couple}}</p></div>
+
+  <section class="stage" id="stage" aria-label="Invitation cover">
+    <div class="stage__backdrop"></div>
+    <div class="stage__viewport" id="viewport">
+      <div class="scene" id="scene"><video class="scene__media" id="sceneVideo" muted playsinline loop preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" data-src="/designs/video/mahal-reveal.mp4?v=1" data-poster="/designs/img/mahal-reveal-poster.webp?v=1" data-src-wide="/designs/video/mahal-reveal-wide.mp4?v=1" data-poster-wide="/designs/img/mahal-reveal-wide-poster.webp?v=1" data-wide-mq="(min-aspect-ratio: 11/10)"></video><div class="scene__light"></div></div>
+      <div class="art" id="art" aria-hidden="true">
+        <div class="art__frame"></div>
+        <div class="art__glow"></div>
+        <div class="art__leaf art__leaf--l"><div class="art__shade"></div><i class="knock" aria-hidden="true"></i></div>
+        <div class="art__leaf art__leaf--r"><div class="art__shade"></div><i class="knock" aria-hidden="true"></i></div>
+      </div>
+      <div class="intro" id="intro">
+        <div class="intro__group" id="introTop">
+<!--if invocation-->          <p class="intro__om" lang="sa">॥ श्री गणेशाय नमः ॥</p>
+<!--end-->          <p class="intro__dear" data-guest-line="dear" hidden></p>
+          <p class="intro__eyebrow" data-i18n="invited">You are invited</p>
+        </div>
+        <div class="intro__group" id="introMain">
+          <h1 class="intro__names" data-i18n="namesBig"></h1>
+          <p class="intro__date" data-i18n="dateDots"></p>
+        </div>
+      </div>
+      <button class="tap" id="tap" type="button" data-i18n-aria="tapAria" aria-label="Open the invitation">
+        <span class="tap__icon" aria-hidden="true"><i class="tap__ripple"></i><i class="tap__ripple"></i><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 25V9.5a3 3 0 0 1 6 0V22"/><path d="M25 21.5a3 3 0 0 1 6 0V24"/><path d="M31 23a3 3 0 0 1 6 0v8.5c0 7.2-5 12.5-12 12.5h-2.4c-3.6 0-6-1.3-8.2-3.9l-6.1-7.3a2.7 2.7 0 0 1 3.9-3.7L19 32"/><path d="M19 32v-7"/></svg></span>
+      </button>
+      <div class="stage__shade" aria-hidden="true"></div>
+      <div class="rise" id="rise">
+        <div class="monogram" aria-hidden="true"><svg viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><g opacity=".85"><path d="M0 0C3-3.2 8.5-3.2 12 0C8.5 3.2 3 3.2 0 0Z" transform="translate(39.6 90.6) rotate(-187.0)"/><path d="M0 0C3-3.2 8.5-3.2 12 0C8.5 3.2 3 3.2 0 0Z" transform="translate(60.4 90.6) rotate(367.0)"/><path d="M0 0C3-3.2 8.5-3.2 12 0C8.5 3.2 3 3.2 0 0Z" transform="translate(27.6 85.2) rotate(-168.0)"/><path d="M0 0C3-3.2 8.5-3.2 12 0C8.5 3.2 3 3.2 0 0Z" transform="translate(72.4 85.2) rotate(348.0)"/><path d="M0 0C3-3.2 8.5-3.2 12 0C8.5 3.2 3 3.2 0 0Z" transform="translate(18.1 76.1) rotate(-149.0)"/><path d="M0 0C3-3.2 8.5-3.2 12 0C8.5 3.2 3 3.2 0 0Z" transform="translate(81.9 76.1) rotate(329.0)"/><path d="M0 0C3-3.2 8.5-3.2 12 0C8.5 3.2 3 3.2 0 0Z" transform="translate(12.0 64.4) rotate(-130.0)"/><path d="M0 0C3-3.2 8.5-3.2 12 0C8.5 3.2 3 3.2 0 0Z" transform="translate(88.0 64.4) rotate(310.0)"/><path d="M0 0C3-3.2 8.5-3.2 12 0C8.5 3.2 3 3.2 0 0Z" transform="translate(10.0 51.3) rotate(-111.0)"/><path d="M0 0C3-3.2 8.5-3.2 12 0C8.5 3.2 3 3.2 0 0Z" transform="translate(90.0 51.3) rotate(291.0)"/><path d="M0 0C3-3.2 8.5-3.2 12 0C8.5 3.2 3 3.2 0 0Z" transform="translate(12.4 38.3) rotate(-92.0)"/><path d="M0 0C3-3.2 8.5-3.2 12 0C8.5 3.2 3 3.2 0 0Z" transform="translate(87.6 38.3) rotate(272.0)"/><path d="M0 0C3-3.2 8.5-3.2 12 0C8.5 3.2 3 3.2 0 0Z" transform="translate(18.9 26.8) rotate(-73.0)"/><path d="M0 0C3-3.2 8.5-3.2 12 0C8.5 3.2 3 3.2 0 0Z" transform="translate(81.1 26.8) rotate(253.0)"/><path d="M0 0C3-3.2 8.5-3.2 12 0C8.5 3.2 3 3.2 0 0Z" transform="translate(28.8 18.1) rotate(-54.0)"/><path d="M0 0C3-3.2 8.5-3.2 12 0C8.5 3.2 3 3.2 0 0Z" transform="translate(71.2 18.1) rotate(234.0)"/></g><path d="M50 91a41 41 0 0 1-38-26M50 91a41 41 0 0 0 38-26" fill="none" stroke="currentColor" stroke-width=".9"/></svg><span>{{initials}}</span><i class="spark"></i><i class="spark"></i><i class="spark"></i><i class="spark"></i><i class="spark"></i></div>
+        <p class="rise__names" data-i18n="namesBig"></p>
+        <p class="rise__date" data-i18n="riseDate"></p>
+        <a class="rise__cue" href="#{{firstSection}}"><span data-i18n="scroll">Scroll</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="topbar">
+    <button class="chip" id="langBtn" type="button" aria-label="हिंदी में पढ़ें"><span class="hi">हिंदी</span></button>
+<!--if music-->    <button class="chip" id="musicBtn" type="button" aria-pressed="false" aria-label="Play music"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button>
+<!--end-->  </div>
+
+  <nav class="waypoint" id="waypoint" data-i18n-aria="navAria" aria-label="Jump to a section">
+    <button class="waypoint__pill" id="waypointBtn" type="button" aria-expanded="false" aria-controls="waypointMenu">
+      <svg class="waypoint__ring" viewBox="0 0 24 24" aria-hidden="true"><circle class="waypoint__track" cx="12" cy="12" r="9"/><circle class="waypoint__fill" cx="12" cy="12" r="9" pathLength="100"/></svg>
+      <span class="waypoint__label" id="waypointLabel" data-i18n="navInvitation">Invitation</span>
+    </button>
+    <div class="waypoint__menu" id="waypointMenu">
+      <a href="#invitation" data-nav="navInvitation" data-i18n="navInvitation">Invitation</a>
+<!--if schedule-->      <a href="#events" data-nav="navEvents" data-i18n="navEvents">Celebrations</a>
+<!--end--><!--if rsvp-->      <a href="#rsvp" data-nav="navRsvp" data-i18n="navRsvp">RSVP</a>
+      <a href="#blessings" data-nav="navWishes" data-i18n="navWishes">Blessings</a>
+<!--end--><!--if schedule-->      <a href="#countdown" data-nav="navCount" data-i18n="navCount">Countdown</a>
+<!--end-->    </div>
+  </nav>
+
+  <canvas class="stage__fx" id="fx" aria-hidden="true"></canvas>
+
+  <main class="paper paper--scenic" id="paper">
+    <div class="scenery" aria-hidden="true" style="--pano-far:url('/designs/img/pano-mahal-far.webp?v=1');--pano-near:url('/designs/img/pano-mahal-near.webp?v=1')">
+      <div class="scenery__far"></div>
+      <div class="scenery__near"></div>
+      <img class="scenery__latkan scenery__latkan--l" src="/designs/img/skin/latkan.webp" alt="" decoding="async">
+      <img class="scenery__latkan scenery__latkan--r" src="/designs/img/skin/latkan.webp" alt="" decoding="async">
+      <img class="scenery__spray scenery__spray--l" src="/designs/img/skin/corner.webp" alt="" decoding="async">
+      <img class="scenery__spray scenery__spray--r" src="/designs/img/skin/corner.webp" alt="" decoding="async">
+    </div>
+<!--if invocation-->    <section class="sheet reveal" id="invocation">
+      <div class="card card--plain">
+      <p class="eyebrow" data-i18n="blessEyebrow">With the blessings of Lord Ganesha</p>
+      <div class="plate ganesha-wrap" data-anim style="margin-top:14px"><img class="halo-wreath" src="/designs/img/skin/wreath.webp" alt="" loading="lazy" decoding="async" data-anim><img class="art-img ganesha" src="/designs/img/wc-ganesha.webp" alt="Lord Ganesha seated on a lotus" width="497" height="560" loading="lazy"></div>
+      <p class="om" lang="sa">॥ ॐ श्री गणेशाय नमः ॥</p>
+      <p class="shloka" lang="sa"><span>वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।</span><span>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</span></p>
+      </div>
+    </section>
+    <div class="bloom-div" data-anim aria-hidden="true"><span class="bloom-div__line"></span><img class="bloom-div__art" src="/designs/img/skin/bouquet.webp" alt="" loading="lazy" decoding="async"><span class="bloom-div__line bloom-div__line--r"></span><i class="petal-fall"></i><i class="petal-fall"></i><i class="petal-fall"></i><i class="petal-fall"></i><i class="petal-fall"></i></div>
+<!--end-->    <section class="sheet reveal" id="invitation">
+      <div class="card card--inv"><img class="swag" src="/designs/img/skin/swag.webp" alt="" loading="lazy" decoding="async" data-anim><img class="corner corner--tl" src="/designs/img/skin/corner.webp" alt="" loading="lazy" decoding="async" data-anim><img class="corner corner--br" src="/designs/img/skin/corner.webp" alt="" loading="lazy" decoding="async" data-anim><span class="bfly bfly--1" data-anim aria-hidden="true"><img src="/designs/img/skin/butterfly-0.webp" alt="" loading="lazy" decoding="async"></span><span class="bfly bfly--2" data-anim aria-hidden="true"><img src="/designs/img/skin/butterfly-3.webp" alt="" loading="lazy" decoding="async"></span>
+      <div class="frame"><span class="twinkles" data-anim aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <p class="eyebrow" data-i18n="invEyebrow">Wedding invitation</p>
+        <h2 class="title" data-i18n="invTitle">Shubh Vivah</h2>
+        <div class="rule"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5c2.2 3 2.2 6.2 0 9.5-2.2-3.3-2.2-6.5 0-9.5zM2.5 12c3-2.2 6.2-2.2 9.5 0-3.3 2.2-6.5 2.2-9.5 0zm9.5 0c3.3-2.2 6.5-2.2 9.5 0-3 2.2-6.2 2.2-9.5 0zm0 0c2.2 3.3 2.2 6.5 0 9.5-2.2-3-2.2-6.2 0-9.5z"/></svg></div>
+        <p class="dear" data-guest-line="dear" hidden></p>
+        <p class="lead" data-i18n="lead">We cordially request your gracious presence with family and friends on the auspicious occasion of the wedding of</p>
+        <div class="couple">
+          <p class="person__name" data-i18n="nameA"></p>
+          <p class="person__parents" data-i18n="parentsA"></p>
+          <p class="weds" data-i18n="weds">weds</p>
+          <p class="person__name" data-i18n="nameB"></p>
+          <p class="person__parents" data-i18n="parentsB"></p>
+        </div>
+        <p class="lead lead--after" data-i18n="leadAfter"></p>
+      </div>
+      </div>
+    </section>
+    <div class="bloom-div bloom-div--toran" data-anim aria-hidden="true"><img class="bloom-div__toran" src="/designs/img/wc-garland.webp" alt="" loading="lazy" decoding="async"><i class="petal-fall"></i><i class="petal-fall"></i><i class="petal-fall"></i><i class="petal-fall"></i><i class="petal-fall"></i></div>
+
+<!--if schedule-->    <section class="sheet sheet--wide reveal" id="events" aria-labelledby="events-title">
+      <p class="eyebrow" data-i18n="eventsEyebrow">Wedding events</p>
+      <h2 class="title" id="events-title" data-i18n="eventsTitle">Celebrations</h2>
+      <div class="rule"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5c2.2 3 2.2 6.2 0 9.5-2.2-3.3-2.2-6.5 0-9.5zM2.5 12c3-2.2 6.2-2.2 9.5 0-3.3 2.2-6.5 2.2-9.5 0zm9.5 0c3.3-2.2 6.5-2.2 9.5 0-3 2.2-6.2 2.2-9.5 0zm0 0c2.2 3.3 2.2 6.5 0 9.5-2.2-3-2.2-6.2 0-9.5z"/></svg></div>
+      <div class="events">
+        {{events}}
+      </div>
+    </section>
+    <div class="bloom-div" data-anim aria-hidden="true"><span class="bloom-div__line"></span><img class="bloom-div__art" src="/designs/img/skin/bouquet.webp" alt="" loading="lazy" decoding="async"><span class="bloom-div__line bloom-div__line--r"></span><i class="petal-fall"></i><i class="petal-fall"></i><i class="petal-fall"></i><i class="petal-fall"></i><i class="petal-fall"></i></div>
+
+<!--end--><!--if rsvp-->    <section class="sheet reveal" id="rsvp" aria-labelledby="rsvp-title">
+      <div class="card card--rsvp"><img class="swag" src="/designs/img/skin/swag.webp" alt="" loading="lazy" decoding="async" data-anim><img class="corner corner--tl" src="/designs/img/skin/corner.webp" alt="" loading="lazy" decoding="async" data-anim><img class="corner corner--br" src="/designs/img/skin/corner.webp" alt="" loading="lazy" decoding="async" data-anim>
+      <div class="frame">
+        <p class="eyebrow" data-i18n="rsvpEyebrow">Kindly reply</p>
+        <h2 class="title" id="rsvp-title" data-i18n="rsvpTitle">Will you join us?</h2>
+        <p class="rsvp-intro" data-i18n="rsvpIntro"></p>
+        <form class="form" id="rsvpForm" novalidate method="post" action="/api/rsvp">
+          {{notice}}
+          <div class="field"><label for="fName" data-i18n="fName">Your name</label><input class="input" id="fName" name="name" type="text" maxlength="80" autocomplete="name" data-i18n-ph="phName" placeholder="e.g. Sharma Family"></div>
+          <fieldset class="field" id="fSide"><legend data-i18n="fSide">Invited by</legend>
+            <div class="choices">
+              <label class="pill"><input type="radio" name="side" value="a"><span data-i18n="sideA"></span></label>
+              <label class="pill"><input type="radio" name="side" value="b"><span data-i18n="sideB"></span></label>
+            </div>
+            <div class="hosts" id="hosts" aria-live="polite" aria-atomic="true"><div class="hosts__clip">
+              <p class="hosts__label"><span data-i18n="rsvpTo">RSVP</span></p>
+              <p class="hosts__names"><span class="hosts__name" data-for="a"><span class="hosts__ink" data-i18n="hostA"></span></span><span class="hosts__name" data-for="b"><span class="hosts__ink" data-i18n="hostB"></span></span></p>
+            </div></div>
+          </fieldset>
+          <fieldset class="field"><legend data-i18n="fJoin">Will you come?</legend>
+            <div class="choices">
+              <label class="pill"><input type="radio" name="attending" value="yes" checked><span data-i18n="yes">Joyfully accept</span></label>
+              <label class="pill"><input type="radio" name="attending" value="no"><span data-i18n="no">Regretfully decline</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="field" data-when-attending><legend data-i18n="fWhich">Which celebrations?</legend>
+            <div class="choices">
+              {{choices}}
+            </div>
+          </fieldset>
+          <div class="field" data-when-attending><label for="fGuests" data-i18n="fGuests">Number of guests</label>
+            <div class="stepper"><button type="button" data-step="-1" data-i18n-aria="fewer" aria-label="Fewer guests">−</button><input id="fGuests" name="guests" type="number" inputmode="numeric" min="1" max="30" value="2"><button type="button" data-step="1" data-i18n-aria="more" aria-label="More guests">+</button></div>
+          </div>
+          <div class="field"><label for="fPhone" data-i18n="fPhone">Phone <span class="opt">(optional)</span></label><input class="input" id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="24" ></div>
+          <div class="field"><label for="fMsg" data-i18n="fMsg">Blessings for the couple <span class="opt">(optional)</span></label><textarea class="input" id="fMsg" name="message" rows="3" maxlength="300" data-i18n-ph="phMsg" placeholder="Wishing you a lifetime of love…"></textarea>
+            <label class="check"><input type="checkbox" name="public"> <span data-i18n="fPublic">Show my name and blessing on the public wall</span></label></div>
+          <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn btn--solid submit" type="submit"><span data-i18n="send">Send RSVP</span></button>
+          <p class="status" id="rsvpStatus" role="status" aria-live="polite"></p>
+        </form>
+        <div class="thanks" id="rsvpThanks" hidden tabindex="-1">
+          <p class="thanks__title" data-i18n="thanksTitle">Dhanyavaad!</p>
+          <p class="thanks__text" id="thanksText"></p>
+          <button class="btn" id="rsvpAgain" type="button"><span data-i18n="again">Send another reply</span></button>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section class="sheet reveal" id="blessings" aria-labelledby="wishes-title">
+      <div class="card card--wishes"><span class="bfly bfly--4" data-anim aria-hidden="true"><img src="/designs/img/skin/butterfly-2.webp" alt="" loading="lazy" decoding="async"></span>
+      <p class="eyebrow" data-i18n="wishesEyebrow">With love</p>
+      <h2 class="title" id="wishes-title" data-i18n="wishesTitle">Blessings</h2>
+      <div class="wishes" id="wishes"><p class="wishes__empty" data-i18n="wishesEmpty">Be the first to bless the couple — <a href="#rsvp">leave a blessing with your RSVP</a>.</p></div>
+      </div>
+    </section>
+
+<!--end-->    <div class="bloom-div bloom-div--toran" data-anim aria-hidden="true"><img class="bloom-div__toran" src="/designs/img/wc-garland.webp" alt="" loading="lazy" decoding="async"><i class="petal-fall"></i><i class="petal-fall"></i><i class="petal-fall"></i><i class="petal-fall"></i><i class="petal-fall"></i></div>
+
+<!--if schedule-->    <section class="sheet reveal" id="countdown" aria-labelledby="count-title">
+      <div class="card card--count"><span class="bfly bfly--3" data-anim aria-hidden="true"><img src="/designs/img/skin/butterfly-1.webp" alt="" loading="lazy" decoding="async"></span>
+      <p class="eyebrow" data-i18n="countEyebrow">The auspicious day</p>
+      <h2 class="title" id="count-title" data-i18n="countTitle">Counting down</h2>
+      <div class="count">
+        <div class="count__unit"><span class="count__num" data-cd="d">00</span><span class="count__label" data-i18n="days">Days</span></div>
+        <div class="count__unit"><span class="count__num" data-cd="h">00</span><span class="count__label" data-i18n="hours">Hours</span></div>
+        <div class="count__unit"><span class="count__num" data-cd="m">00</span><span class="count__label" data-i18n="minutes">Minutes</span></div>
+        <div class="count__unit"><span class="count__num" data-cd="s">00</span><span class="count__label" data-i18n="seconds">Seconds</span></div>
+      </div>
+      <p class="lead" id="countNote" hidden></p>
+      <div class="plate count__diya" data-anim><img class="art-img" src="/designs/img/wc-diya.webp" alt="" width="420" height="379" loading="lazy"></div>
+      </div>
+    </section>
+<!--end-->    <section class="sheet reveal finale" aria-label="Jaimala">
+      <div class="card card--finale"><img class="swag" src="/designs/img/skin/swag.webp" alt="" loading="lazy" decoding="async" data-anim>
+        <div class="finale__media"><video class="finale__video" id="finaleVideo" muted playsinline loop preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" data-src="/designs/video/varmala.mp4?v=1" data-poster="/designs/img/varmala-poster.webp?v=1"></video></div>
+      </div>
+    </section>
+
+    <footer class="sheet reveal closing">
+      <div class="card card--closing"><img class="swag swag--closing" src="/designs/img/skin/swag.webp" alt="" loading="lazy" decoding="async" data-anim><span class="bfly bfly--5" data-anim aria-hidden="true"><img src="/designs/img/skin/butterfly-3.webp" alt="" loading="lazy" decoding="async"></span>
+      <p class="closing__script" data-i18n="closingScript">We look forward to celebrating with you</p>
+      <p class="closing__from" data-i18n="closingFrom"></p>
+      <div class="plate kalash"><img class="art-img" src="/designs/img/wc-kalash.webp" alt="" width="340" height="420" loading="lazy"></div>
+      <p class="tag">{{hashtag}}</p>
+      </div>
+    </footer>
+  </main>
+
+<!--if music-->  <audio id="bgm" preload="auto" loop><source src="/audio/soft-fusion.mp3?v=1" type="audio/mpeg"></audio>
+<!--end-->  <script src="/js/vendor/gsap.min.js" defer></script>
+  <script src="/config.js" defer></script>
+  <script src="/designs/i18n.js" defer></script>
+  <script src="/designs/real.js?v=23" defer></script>
+</body>
+</html>

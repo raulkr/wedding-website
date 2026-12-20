@@ -1,0 +1,17 @@
+      <article class="event card card--event"><img class="corner corner--tr" src="/designs/img/skin/corner.webp" alt="" loading="lazy" decoding="async" data-anim><img class="corner corner--bl" src="/designs/img/skin/corner.webp" alt="" loading="lazy" decoding="async" data-anim>
+        {{art}}
+        <h3 class="event__name" data-i18n="event{{id}}Name"></h3>
+        <p class="event__day" data-i18n="event{{id}}Day"></p>
+        <p class="event__line" data-i18n="event{{id}}Time"></p>
+        <figure class="venue" data-anim>
+          {{image}}
+          <figcaption class="event__place"><span class="place__name" data-i18n="event{{id}}Place"></span><span class="place__addr" data-i18n="event{{id}}Addr"></span></figcaption>
+        </figure>
+        <div class="actions">
+          <a class="btn" href="{{directions}}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span data-i18n="directions">Directions</span></a>
+          <details class="cal">
+            <summary class="btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg><span data-i18n="addCal">Add to calendar</span></summary>
+            <div class="cal__menu"><a href="{{google}}" target="_blank" rel="noopener noreferrer" data-i18n="gcal">Google Calendar</a><a href="/cal/{{id}}.ics" data-i18n="ical">Apple / Outlook calendar</a></div>
+          </details>
+        </div>
+      </article>

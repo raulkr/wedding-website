@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wedding Website"
+  short_description: "Build a bilingual, animated wedding invitation with RSVPs"
+  default_prompt: "Use $wedding-website to create and preview our wedding invitation."

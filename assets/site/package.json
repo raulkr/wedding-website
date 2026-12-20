@@ -1,0 +1,20 @@
+{
+  "name": "wedding-invitation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "build:production": "node tools/build.mjs --production",
+    "dev": "npm run build && node tools/local.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "gsap": "3.15.0",
+    "sharp": "0.35.4",
+    "wrangler": "4.142.0"
+  }
+}

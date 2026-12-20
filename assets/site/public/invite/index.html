@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" class="js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Personal invitations</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#3a0911">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/tools.css">
+  <style>
+    .tool__main { overflow-wrap: anywhere; }
+    .tool__link { white-space: pre-wrap; line-height: 1.4; }
+    .tool__card details { margin-top: 20px; }
+    .tool__card summary { cursor: pointer; color: var(--gold-200); margin-bottom: 14px; }
+    .tool__card button:disabled { cursor: default; opacity: .55; }
+    .sent-check { display: flex; align-items: center; gap: 5px; font-size: 16px; padding: 4px; }
+    .sent-check input { width: 18px; height: 18px; accent-color: var(--gold-200); }
+    .field-error { color: #ffd0c5; font-size: 16px; }
+    .field-error:empty { display: none; }
+    #previewNote { margin-top: 12px; color: var(--gold-200); }
+    #bulkError { margin-bottom: 12px; }
+  </style>
+  <script src="/config.js" defer></script>
+  <script src="/js/invite.js" defer></script>
+</head>
+<body class="tool">
+  <div class="bg" aria-hidden="true"><div class="bg__pattern"></div></div>
+  <main class="tool__main">
+    <header class="tool__head">
+      <p class="tool__eyebrow foil" id="couple"></p>
+      <h1 class="tool__title">Personal invitations</h1>
+      <p class="tool__lede">Each link greets your guest by name. Anyone with the link can see that name, so keep private details out of it.</p>
+      <p class="tool__lede" id="previewNote" hidden>Preview only. Links point to this host. Open this tool on the published site to use WhatsApp.</p>
+      <noscript>Enable JavaScript to create invitations.</noscript>
+    </header>
+
+    <section class="tool__card" aria-labelledby="one-title">
+      <h2 class="tool__h2" id="one-title">One guest</h2>
+      <div class="field">
+        <label for="lang">Message and invitation language</label>
+        <select class="input" id="lang">
+          <option value="en">English</option>
+          <option value="hi">हिंदी (Hindi)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="gName">Guest name <span class="opt">(leave blank for a general invitation)</span></label>
+        <input class="input" id="gName" dir="auto" type="text" maxlength="60" autocomplete="off" placeholder="Name or family" aria-describedby="nameError">
+        <p class="field-error" id="nameError" role="alert"></p>
+      </div>
+      <div class="field">
+        <label for="gPhone">WhatsApp number <span class="opt">(optional, include + and country code)</span></label>
+        <input class="input" id="gPhone" type="tel" maxlength="30" autocomplete="off" placeholder="+91 …" aria-describedby="phoneError">
+        <p class="field-error" id="phoneError" role="alert"></p>
+      </div>
+      <p class="tool__link" id="message" dir="auto"></p>
+      <div class="tool__actions">
+        <button class="btn btn--gold" id="gWa" type="button" disabled>Open WhatsApp</button>
+        <button class="btn" id="gCopy" type="button">Copy message</button>
+        <button class="btn" id="gLink" type="button">Copy link</button>
+        <a class="btn" id="gPreview" href="/" target="_blank" rel="noopener noreferrer">Preview</a>
+      </div>
+      <details>
+        <summary>Edit the message for all guests</summary>
+        <p class="tool__hint">Use <code>{name}</code> for the guest and <code>{link}</code> for their invitation. If you omit the link, it goes at the end. Each language has its own draft until you reload this page.</p>
+        <label class="visually-hidden" for="tpl">Message template</label>
+        <textarea class="input" id="tpl" rows="10" autocomplete="off" dir="auto"></textarea>
+        <button class="btn" id="tplReset" type="button">Restore this language’s message</button>
+      </details>
+    </section>
+
+    <section class="tool__card" aria-labelledby="many-title">
+      <h2 class="tool__h2" id="many-title">Guest list</h2>
+      <p class="tool__hint">Enter one name per line. To open a specific chat, add a comma followed by the WhatsApp number with its country code. Review each chat and tick Sent yourself. This page keeps your list and ticks only until you reload.</p>
+      <label class="visually-hidden" for="bulk">Guest list</label>
+      <textarea class="input" id="bulk" rows="5" autocomplete="off" spellcheck="false" aria-describedby="bulkError" placeholder="One guest or family per line"></textarea>
+      <p class="field-error" id="bulkError" role="alert"></p>
+      <div class="tool__actions">
+        <button class="btn btn--gold" id="bulkGo" type="button">Create links</button>
+        <button class="btn" id="clear" type="button">Clear list</button>
+      </div>
+      <p class="bulk-list__summary" id="bulkSummary" role="status"></p>
+      <ol class="bulk-list" id="bulkList"></ol>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

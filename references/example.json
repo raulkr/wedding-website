@@ -1,0 +1,46 @@
+{
+  "draft": true,
+  "names": ["Aarav", "Meera"],
+  "namesHi": ["आरव", "मीरा"],
+  "parents": ["Son of Nisha & Vivek", "Daughter of Kavita & Nitin"],
+  "parentsHi": ["निशा एवं विवेक के सुपुत्र", "कविता एवं नितिन की सुपुत्री"],
+  "contacts": ["Isha & Dev", "Pia & Arjun"],
+  "contactsHi": ["ईशा एवं देव", "पिया एवं अर्जुन"],
+  "city": "Jaipur",
+  "cityHi": "जयपुर",
+  "mainEvent": "wedding",
+  "events": [
+    {
+      "id": "engagement",
+      "title": "Engagement",
+      "titleHi": "सगाई",
+      "start": "2027-11-26T18:30+05:30",
+      "end": "2027-11-26T22:30+05:30",
+      "venue": "The Rose Courtyard",
+      "venueHi": "गुलाब आँगन",
+      "address": "Civil Lines, Jaipur",
+      "addressHi": "सिविल लाइन्स, जयपुर",
+      "note": "Dinner to follow",
+      "noteHi": "तत्पश्चात् प्रीतिभोज",
+      "art": "rings"
+    },
+    {
+      "id": "wedding",
+      "title": "Baraat & Wedding",
+      "titleHi": "बारात एवं शुभ विवाह",
+      "start": "2027-11-27T19:00+05:30",
+      "end": "2027-11-28T00:30+05:30",
+      "venue": "Mogra Gardens",
+      "venueHi": "मोगरा गार्डन्स",
+      "address": "Amer Road, Jaipur",
+      "addressHi": "आमेर रोड, जयपुर",
+      "note": "Baraat at the garden gate",
+      "noteHi": "बगीचे के मुख्य द्वार पर बारात",
+      "art": "wedding"
+    }
+  ],
+  "music": true,
+  "invocation": true,
+  "rsvp": true,
+  "siteUrl": ""
+}

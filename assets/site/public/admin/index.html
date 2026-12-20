@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>RSVPs &amp; blessings</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#3a0911">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/tools.css">
+  <script src="/config.js" defer></script>
+  <script src="/js/admin.js" defer></script>
+</head>
+<body class="tool">
+  <div class="bg" aria-hidden="true"><div class="bg__pattern"></div></div>
+  <main class="tool__main">
+    <header class="tool__head">
+      <p class="tool__eyebrow foil" id="names"></p>
+      <h1 class="tool__title">RSVPs &amp; blessings</h1>
+      <p class="tool__lede" id="lede">The family dashboard is unavailable.</p>
+    </header>
+
+    <section class="tool__card" id="loginCard" hidden>
+      <form class="login" id="loginForm" autocomplete="off">
+        <label for="key">Admin key</label>
+        <input class="input" id="key" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" required>
+        <button class="btn btn--gold" type="submit">Open RSVPs</button>
+        <p class="form-status" id="loginStatus" role="status"></p>
+      </form>
+    </section>
+
+    <div id="dash" hidden>
+      <section class="tool__card">
+        <h2 class="tool__h2" tabindex="-1" id="everyone">Everyone</h2>
+        <div class="stats" id="stats"></div>
+        <div class="tool__actions">
+          <button class="btn" id="refresh" type="button">Refresh</button>
+          <button class="btn" id="csv" type="button">Download CSV</button>
+          <button class="btn" id="logout" type="button">Sign out</button>
+        </div>
+        <p class="muted">The CSV includes phone numbers and private blessings. Keep it within the family.</p>
+      </section>
+      <p class="muted" id="empty" hidden>No replies yet. <a href="/invite/">Create personal invitations</a>.</p>
+      <div id="groups"></div>
+    </div>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>

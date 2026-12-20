@@ -1,0 +1,17 @@
+.DS_Store
+node_modules/
+.wrangler/
+.env*
+.dev.vars*
+/our-wedding/
+wedding.json
+hosting.json
+wrangler.toml
+wrangler.json*
+assets/site/public/config.js
+assets/site/public/index.html
+assets/site/public/designs/i18n.js
+assets/site/public/cal/
+assets/site/public/js/vendor/
+assets/site/public/img/preview.jpg
+assets/site/lib/config.js
